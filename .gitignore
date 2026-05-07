@@ -1,0 +1,8 @@
+node_modules/
+.playwright/
+*.log
+web-preview.png
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db

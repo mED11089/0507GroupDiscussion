@@ -1,0 +1,339 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>問題五：顯影劑外滲傷害互動學習</title>
+  <meta name="description" content="以分幕案例、互動判斷與關卡測驗學習新生兒顯影劑外滲、筋膜室症候群、評估、治療與預防。">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero" id="top">
+    <nav class="topbar" aria-label="主要導覽">
+      <a class="brand" href="#top">單元十 · 問題五</a>
+      <div class="nav-actions">
+        <a href="#stage-1">開始</a>
+        <a href="#toolbox">工具</a>
+        <a href="#summary">總結</a>
+        <button id="resetProgress" type="button">重置進度</button>
+      </div>
+    </nav>
+
+    <div class="hero-inner">
+      <div class="hero-copy">
+        <p class="eyebrow">Contrast Extravasation · Neonatal Limb Threat</p>
+        <h1>妹妹可能發生的情形、評估、治療與預防</h1>
+        <p class="lead">
+          一次 MRI 顯影劑外滲，為什麼可能從「局部腫脹」在數小時內變成需要緊急減壓的肢體危機？
+        </p>
+        <div class="hero-actions">
+          <a class="primary-button" href="#stage-1">往下捲動</a>
+          <a class="secondary-button" href="問題五_顯影劑外滲傷害分析.md">閱讀原始 Markdown</a>
+        </div>
+      </div>
+
+      <aside class="vitals-card" aria-label="個案初始警訊">
+        <div class="vitals-header">
+          <span>床邊警訊</span>
+          <strong>High Risk</strong>
+        </div>
+        <div class="vital-list">
+          <div><span>肢體</span><strong>冰冷、緊繃</strong></div>
+          <div><span>灌流</span><strong>CRT 延長</strong></div>
+          <div><span>病灶</span><strong>KHE/KMP 疑慮</strong></div>
+          <div><span>處置</span><strong>需立即升級</strong></div>
+        </div>
+      </aside>
+    </div>
+  </header>
+
+  <div class="sticky-progress" aria-label="閱讀進度">
+    <div class="sticky-progress__bar" id="readProgress"></div>
+  </div>
+
+  <main class="layout">
+    <aside class="sidebar" aria-label="學習導覽">
+      <div class="sidebar-card">
+        <p class="sidebar-title">學習進度</p>
+        <div class="progress-label">
+          <span>已完成關卡</span>
+          <strong id="progressText">0 / 6</strong>
+        </div>
+        <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+        <nav id="stageMap" class="stage-map" aria-label="分幕列表"></nav>
+      </div>
+    </aside>
+
+    <div class="content">
+      <section class="intro-panel" id="map">
+        <p class="section-kicker">Learning Path</p>
+        <h2>用案例推進學習</h2>
+        <p>
+          本頁把「問題五_顯影劑外滲傷害分析.md」與「問題五_slides.md」整理成六幕。每一幕最後都有關卡，
+          答對後才會解鎖下一段，避免只滑過內容而沒有完成臨床推理。
+        </p>
+        <div class="intro-grid">
+          <article>
+            <span>01</span>
+            <h3>先讀情境</h3>
+            <p>把妹妹的背景、MRI 顯影劑注射與後續肢體變化串成時間線。</p>
+          </article>
+          <article>
+            <span>02</span>
+            <h3>判斷危機</h3>
+            <p>分辨一般外滲、嚴重外滲與急性筋膜室症候群。</p>
+          </article>
+          <article>
+            <span>03</span>
+            <h3>作出處置</h3>
+            <p>用互動工具練習何時觀察、何時會診、何時不能再等。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="stage" id="stage-1" data-stage="1">
+        <p class="stage-label">第一幕</p>
+        <h2>一個看似局部的外滲，為什麼變成全科都要緊張的事件？</h2>
+        <div class="stage-grid">
+          <div class="prose">
+            <p>
+              妹妹原有右臉 port-wine stain，需鑑別 Sturge-Weber syndrome；另有右大腿快速增大的血管性病灶與血小板偏低，
+              讓團隊懷疑 kaposiform hemangioendothelioma（KHE）合併 Kasabach-Merritt phenomenon（KMP）。
+            </p>
+            <p>
+              為了評估病灶範圍，安排 MRI with contrast。顯影劑經周邊靜脈注射後，局部開始腫脹、皮膚顏色改變，
+              接著出現患肢冰冷、張力上升與灌流變差。這時核心問題不是「有沒有外滲」而已，而是：
+              <strong>外滲是否已經壓垮肢體微循環？</strong>
+            </p>
+            <div class="timeline">
+              <div><b>T0</b><span>MRI 顯影劑經 peripheral IV 注射</span></div>
+              <div><b>T+</b><span>局部腫脹、皮膚緊繃、顏色改變</span></div>
+              <div><b>T++</b><span>冰冷、CRT 延長、疼痛或哭鬧增加</span></div>
+              <div><b>Now</b><span>高度警覺 contrast extravasation injury + compartment syndrome</span></div>
+            </div>
+          </div>
+          <aside class="teaching-card danger">
+            <h3>本案紅旗</h3>
+            <ul>
+              <li>新生兒：無法清楚描述疼痛，惡化容易被低估。</li>
+              <li>周邊靜脈注射顯影劑：外滲可能快速造成局部壓力上升。</li>
+              <li>患肢冰冷與灌流變差：不只是皮膚問題，而是肢體灌流危機。</li>
+              <li>KMP 疑慮：血小板與凝血異常會讓手術與出血風險更複雜。</li>
+            </ul>
+          </aside>
+        </div>
+        <div class="quiz-card" data-quiz="1"></div>
+      </section>
+
+      <section class="stage locked" id="stage-2" data-stage="2" aria-disabled="true">
+        <div class="locked-banner">回答上一題後解鎖</div>
+        <p class="stage-label">第二幕</p>
+        <h2>可能發生的情形：從顯影劑外滲到急性筋膜室症候群</h2>
+        <div class="stage-grid">
+          <div class="prose">
+            <p>
+              顯影劑外滲造成三種主要傷害：高滲透壓導致水分移動與組織水腫、直接細胞毒性、以及外滲體積造成的機械性壓迫。
+              當壓力累積在筋膜室內，微血管灌流會下降，缺血又造成更多水腫，形成惡性循環。
+            </p>
+            <div class="pathway" aria-label="病理生理路徑">
+              <button type="button" data-cycle="0">外滲</button>
+              <button type="button" data-cycle="1">水腫</button>
+              <button type="button" data-cycle="2">壓力上升</button>
+              <button type="button" data-cycle="3">灌流下降</button>
+              <button type="button" data-cycle="4">缺血壞死</button>
+            </div>
+            <p class="cycle-output" id="cycleOutput">點選上方節點，逐步查看病理生理變化。</p>
+          </div>
+          <aside class="teaching-card">
+            <h3>三個關鍵閾值</h3>
+            <div class="metric"><strong>&gt; 30 mmHg</strong><span>筋膜室壓力危險值</span></div>
+            <div class="metric"><strong>ΔP &lt; 30 mmHg</strong><span>舒張壓 - 室內壓，代表灌流壓不足</span></div>
+            <div class="metric"><strong>4-6 小時</strong><span>缺血越久，不可逆神經肌肉損傷風險越高</span></div>
+          </aside>
+        </div>
+        <div class="quiz-card" data-quiz="2"></div>
+      </section>
+
+      <section class="stage locked" id="stage-3" data-stage="3" aria-disabled="true">
+        <div class="locked-banner">回答上一題後解鎖</div>
+        <p class="stage-label">第三幕</p>
+        <h2>評估：不要只看外觀，要連續追蹤神經血管狀態</h2>
+        <div class="stage-grid">
+          <div class="prose">
+            <p>
+              筋膜室症候群的早期診斷主要靠臨床。新生兒不能說「麻、痛、緊」，因此需要把行為變化、患肢張力、
+              顏色、溫度、CRT、Doppler、活動與雙側比較寫成連續紀錄。
+            </p>
+            <div class="tabs" role="tablist" aria-label="評估面向">
+              <button class="tab active" type="button" data-tab="tab-neuro">6P 評估</button>
+              <button class="tab" type="button" data-tab="tab-lab">抽血與凝血</button>
+              <button class="tab" type="button" data-tab="tab-stage">外滲分級</button>
+            </div>
+            <div class="tab-panel active" id="tab-neuro">
+              <div class="sixp-grid">
+                <article><b>Pain</b><span>哭鬧、被動牽拉痛、止痛反應差</span></article>
+                <article><b>Pressure</b><span>患部 tense swelling、woody hardness</span></article>
+                <article><b>Pallor</b><span>蒼白、發紺、mottling</span></article>
+                <article><b>Pulselessness</b><span>脈搏弱或 Doppler 訊號異常</span></article>
+                <article><b>Paresthesia</b><span>觸碰反應異常或躁動</span></article>
+                <article><b>Paralysis</b><span>主動活動減少，是晚期危險徵象</span></article>
+              </div>
+            </div>
+            <div class="tab-panel" id="tab-lab">
+              <table>
+                <thead><tr><th>檢查</th><th>目的</th></tr></thead>
+                <tbody>
+                  <tr><td>CBC / Platelet</td><td>評估 KMP 造成的血小板消耗</td></tr>
+                  <tr><td>PT / aPTT / Fibrinogen / D-dimer</td><td>評估消耗性凝血異常或 DIC 風險</td></tr>
+                  <tr><td>CK / Myoglobin / Lactate</td><td>追蹤缺血、肌肉壞死與代謝壓力</td></tr>
+                  <tr><td>Doppler</td><td>確認末梢血流，但正常脈搏不能排除早期 CS</td></tr>
+                </tbody>
+              </table>
+            </div>
+            <div class="tab-panel" id="tab-stage">
+              <p><strong>Stage 4 外滲傷害</strong>：出現灌流受損、神經學異常、皮膚壞死風險或疑似筋膜室症候群。此時不能只用一般外滲流程處理。</p>
+            </div>
+          </div>
+          <aside class="decision-tool" id="toolbox">
+            <h3>互動工具：床邊升級判斷</h3>
+            <p>勾選目前看到的徵象，練習判斷處置層級。</p>
+            <label><input type="checkbox" class="risk-check" value="2"> 患肢冰冷或明顯蒼白</label>
+            <label><input type="checkbox" class="risk-check" value="2"> tense swelling / 皮膚發亮</label>
+            <label><input type="checkbox" class="risk-check" value="2"> CRT 延長或 Doppler 異常</label>
+            <label><input type="checkbox" class="risk-check" value="1"> 哭鬧、被動牽拉痛或疼痛惡化</label>
+            <label><input type="checkbox" class="risk-check" value="1"> KMP 或凝血異常疑慮</label>
+            <div class="risk-meter"><span id="riskNeedle"></span></div>
+            <p class="risk-result" id="riskResult">尚未選擇徵象。</p>
+          </aside>
+        </div>
+        <div class="quiz-card" data-quiz="3"></div>
+      </section>
+
+      <section class="stage locked" id="stage-4" data-stage="4" aria-disabled="true">
+        <div class="locked-banner">回答上一題後解鎖</div>
+        <p class="stage-label">第四幕</p>
+        <h2>治療：先止損，再判斷是否需要外科減壓</h2>
+        <div class="stage-grid">
+          <div class="prose">
+            <p>
+              外滲當下的第一步不是拔掉針就結束，而是要停止注射、保留導管嘗試回抽、抬高患肢、標記邊界、拍照紀錄，
+              並開始密集神經血管評估。若已出現缺血或 CS 徵象，目標立刻轉為恢復灌流。
+            </p>
+            <div class="flowline">
+              <article><span>1</span><b>停止注射</b><small>避免更多顯影劑進入組織</small></article>
+              <article><span>2</span><b>保留導管回抽</b><small>可嘗試抽回殘留藥液</small></article>
+              <article><span>3</span><b>抬高與標記</b><small>避免加壓包紮，記錄範圍</small></article>
+              <article><span>4</span><b>密集評估</b><small>顏色、溫度、CRT、活動、疼痛</small></article>
+              <article><span>5</span><b>外科會診</b><small>疑似 CS 時不可延誤</small></article>
+              <article><span>6</span><b>Fasciotomy</b><small>灌流危機時解除壓力</small></article>
+            </div>
+          </div>
+          <aside class="teaching-card danger">
+            <h3>不要被保守處置拖住</h3>
+            <p>
+              冷敷與 hyaluronidase 可在部分外滲情境考慮，但若已經出現 cold extremity、tense swelling、
+              灌流惡化或神經學異常，這些不能取代 fasciotomy 或其他減壓處置。
+            </p>
+          </aside>
+        </div>
+        <div class="quiz-card" data-quiz="4"></div>
+      </section>
+
+      <section class="stage locked" id="stage-5" data-stage="5" aria-disabled="true">
+        <div class="locked-banner">回答上一題後解鎖</div>
+        <p class="stage-label">第五幕</p>
+        <h2>預防：把「小心一點」變成可執行的照護流程</h2>
+        <div class="stage-grid">
+          <div class="prose">
+            <p>
+              預防外滲不能只靠個人經驗。對新生兒、高壓注射、周邊小血管、刺激性或高滲藥液，都要事先視為高風險。
+              團隊應建立外滲處置包、通報流程、紀錄模板與升級條件。
+            </p>
+            <div class="bundle">
+              <article><strong>S</strong><span>Site selection：選擇可觀察、易固定的部位</span></article>
+              <article><strong>T</strong><span>Transparent dressing：透明敷料方便監測</span></article>
+              <article><strong>I</strong><span>Inspection：注射前、中、後反覆檢查</span></article>
+              <article><strong>C</strong><span>Catheter securement：固定導管，避免移位</span></article>
+              <article><strong>K</strong><span>Knowledge：團隊熟悉外滲與 CS 紅旗</span></article>
+            </div>
+          </div>
+          <aside class="teaching-card">
+            <h3>KMP 帶來的額外風險</h3>
+            <ul>
+              <li>血小板下降與纖維蛋白原下降，可能增加出血風險。</li>
+              <li>若需要手術減壓，需同步通知血液科、外科與 NICU 團隊。</li>
+              <li>血品補充要看臨床出血、手術需求與凝血資料，避免只看單一數值。</li>
+            </ul>
+          </aside>
+        </div>
+        <div class="quiz-card" data-quiz="5"></div>
+      </section>
+
+      <section class="stage locked" id="stage-6" data-stage="6" aria-disabled="true">
+        <div class="locked-banner">回答上一題後解鎖</div>
+        <p class="stage-label">第六幕</p>
+        <h2>臨床決策模擬：你會如何排序處置？</h2>
+        <p>
+          將下列步驟依照最合理順序排列。這題不是考記憶，而是練習在急症中先止損、再評估、再升級。
+        </p>
+        <div class="sorter" id="sorter" aria-label="處置排序互動">
+          <button type="button" data-order="3">抬高患肢、標記腫脹邊界、拍照紀錄</button>
+          <button type="button" data-order="1">立刻停止顯影劑注射</button>
+          <button type="button" data-order="5">若有缺血徵象，立即外科會診</button>
+          <button type="button" data-order="2">保留導管並嘗試回抽殘留藥液</button>
+          <button type="button" data-order="4">進行連續神經血管評估</button>
+        </div>
+        <div class="sort-actions">
+          <button class="primary-small" id="checkSort" type="button">檢查排序</button>
+          <button class="secondary-small" id="clearSort" type="button">重新排序</button>
+        </div>
+        <p class="sort-feedback" id="sortFeedback">依序點選步驟後檢查。</p>
+        <div class="quiz-card" data-quiz="6"></div>
+      </section>
+
+      <section class="summary locked" id="summary" aria-disabled="true">
+        <div class="locked-banner">完成所有關卡後解鎖</div>
+        <p class="stage-label">尾聲</p>
+        <h2>所有問題的答案</h2>
+        <div class="summary-grid">
+          <article>
+            <h3>妹妹可能發生什麼？</h3>
+            <p>最可能是顯影劑外滲傷害，且已出現急性筋膜室症候群的高風險徵象。</p>
+          </article>
+          <article>
+            <h3>怎麼評估？</h3>
+            <p>連續神經血管評估、雙側比較、CRT/Doppler、必要時室內壓量測；同步評估 KMP 造成的血小板與凝血異常。</p>
+          </article>
+          <article>
+            <h3>怎麼治療？</h3>
+            <p>停止注射、保留導管回抽、抬高與紀錄；若有灌流危機，立即外科會診並考慮 fasciotomy。</p>
+          </article>
+          <article>
+            <h3>怎麼預防？</h3>
+            <p>建立高風險辨識、注射監測、通報升級、外滲處置包與團隊教育。</p>
+          </article>
+        </div>
+        <details class="references">
+          <summary>參考文獻</summary>
+          <ol>
+            <li>ACR Committee on Drugs and Contrast Media. ACR Manual on Contrast Media. 2024.</li>
+            <li>Infusion Nurses Society. Infusion Therapy Standards of Practice. 2024.</li>
+            <li>Doellman D, et al. Infiltration and extravasation. Journal of Infusion Nursing. 2009.</li>
+            <li>Wilkins CE, Emmerson AJB. Extravasation injuries on regional neonatal units. 2004.</li>
+            <li>von Keudell AG, et al. Diagnosis and treatment of acute extremity compartment syndrome. The Lancet. 2015.</li>
+            <li>Mabvuure NT, et al. Acute compartment syndrome of the limbs. The Open Orthopaedics Journal. 2012.</li>
+            <li>Mack JM, Crary SE. How we approach coagulopathy with vascular anomalies. Pediatric Blood & Cancer. 2022.</li>
+          </ol>
+        </details>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <span>GitHub Pages ready · no build step required</span>
+    <a href="#top">回到頂端</a>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
